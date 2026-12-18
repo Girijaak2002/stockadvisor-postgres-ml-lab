@@ -1,0 +1,33 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Generated datasets
+data/
+
+# Machine learning artifacts
+artifacts/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# IDE settings
+.vscode/
+
+# Tableau export
+stockadvisor_tableau.csv
